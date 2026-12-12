@@ -52,6 +52,13 @@ Steps 3 and 4 can run independently after step 2. Steps 5 and 6 are independent 
 
 We report accuracy, precision, recall, F1-score, ROC-AUC and average precision, with phishing as the positive class. Both models use the same feature subsets and partitions within each protocol. The final paper and saved notebook outputs document the experimental results.
 
-## Team contributions
+## Team Members — Group 4
 
-CPCS433 : Group 4
+- Hanna Yousuf
+- Reem Ali Al-zahrani
+- Luluah Al-swill
+- Khadijah Baaqil
+
+Department of Computer Science  
+King Abdulaziz University  
+CPCS433 — Ai topics | Fall 2026

@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn==1.6.1
+tensorflow
+matplotlib
+seaborn
+tldextract==5.4.0
+pyarrow
+joblib

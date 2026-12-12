@@ -6,7 +6,7 @@ We compare Random Forest (RF) and Multilayer Perceptron (MLP) for phishing URL d
 
 - [PhiUSIIL Phishing URL Dataset (UCI)](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset)
 - [Hannousse Web Page Phishing Detection (Mendeley Data, version 3)](https://data.mendeley.com/datasets/c2gw7fy2j4/3)
-- Google Drive project files: [INSERT_DRIVE_LINK](https://drive.google.com/drive/folders/1K2RCgTbnYirgMY9QzE-ztSMVJ2N5SMbW?usp=drive_link)
+- Google Drive project files: (https://drive.google.com/drive/folders/1K2RCgTbnYirgMY9QzE-ztSMVJ2N5SMbW?usp=drive_link)
 
 ## Experimental design
 

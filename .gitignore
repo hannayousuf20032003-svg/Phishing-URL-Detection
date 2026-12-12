@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datasets and processed data
+*.csv
+*.parquet
+*.pkl
+
+# Trained models
+*.joblib
+*.keras
+*.h5
+
+# Local environment
+.env
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
